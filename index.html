@@ -1,0 +1,505 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FIFA 2026 六大熱門下注評估｜勝率・賠率・球員現況</title>
+<style>
+:root{
+  --green:#3CAC3B; --blue:#2A398D; --red:#E61D25; --silver:#D1D4D1; --charcoal:#474A4A;
+  --ink:#0b1020; --paper:#f7f8f5; --card:#ffffff; --gold:#c7a44d; --muted:#68707a; --line:rgba(11,16,32,.12);
+  --shadow:0 18px 50px rgba(10,18,32,.12); --radius:24px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;color:var(--ink);background:
+  radial-gradient(circle at 10% 0%, rgba(60,172,59,.20), transparent 28%),
+  radial-gradient(circle at 88% 10%, rgba(42,57,141,.18), transparent 30%),
+  linear-gradient(135deg,#fbfbf7 0%, #eef2ea 100%);}
+body::before{content:"";position:fixed;inset:0;z-index:-1;opacity:.25;background-image:
+  linear-gradient(90deg, transparent 49.7%, rgba(42,57,141,.16) 50%, transparent 50.3%),
+  radial-gradient(circle at 50% 50%, transparent 0 9rem, rgba(71,74,74,.16) 9.05rem 9.12rem, transparent 9.2rem),
+  linear-gradient(0deg, rgba(60,172,59,.08) 1px, transparent 1px);
+  background-size: 100% 100%, 48rem 48rem, 36px 36px;}
+a{color:inherit}
+.container{width:min(1440px,94vw);margin:0 auto}
+.hero{position:relative;overflow:hidden;margin:26px auto 18px;border-radius:34px;background:linear-gradient(135deg,#0a1026 0%,#173a28 48%,#2A398D 100%);color:white;box-shadow:var(--shadow);}
+.hero::before{content:"";position:absolute;inset:-40% -15% auto auto;width:60%;height:160%;background:radial-gradient(circle,rgba(230,29,37,.55),transparent 58%);transform:rotate(18deg)}
+.hero::after{content:"";position:absolute;left:-90px;bottom:-150px;width:360px;height:360px;border:28px solid rgba(255,255,255,.12);border-radius:50%}
+.hero-inner{position:relative;z-index:1;padding:44px}
+.kicker{display:inline-flex;gap:10px;align-items:center;padding:8px 12px;border:1px solid rgba(255,255,255,.25);border-radius:999px;background:rgba(255,255,255,.10);backdrop-filter:blur(8px);font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+h1{font-size:clamp(32px,5vw,72px);line-height:1.02;margin:18px 0 14px;letter-spacing:-.05em}
+.hero p{max-width:860px;font-size:18px;line-height:1.75;color:rgba(255,255,255,.86);margin:0}
+.hero-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:28px}
+.hero-stat{padding:18px;border-radius:18px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18)}
+.hero-stat b{display:block;font-size:26px;color:#fff} .hero-stat span{color:rgba(255,255,255,.74);font-size:13px}
+.nav{position:sticky;top:0;z-index:9;background:rgba(247,248,245,.82);backdrop-filter:blur(14px);border-bottom:1px solid rgba(11,16,32,.08)}
+.nav .container{display:flex;gap:10px;align-items:center;justify-content:space-between;padding:12px 0;flex-wrap:wrap}
+.tabs{display:flex;gap:8px;flex-wrap:wrap}
+.tab,.ghost-btn{border:1px solid var(--line);background:rgba(255,255,255,.78);border-radius:999px;padding:10px 14px;font-weight:700;cursor:pointer;color:var(--charcoal)}
+.tab.active{background:var(--ink);color:white;border-color:var(--ink)}
+.search{min-width:260px;flex:1;max-width:460px;border:1px solid var(--line);border-radius:999px;background:white;padding:12px 16px;font-size:15px}
+.section{padding:28px 0}
+.section h2{font-size:30px;margin:0 0 8px;letter-spacing:-.03em}
+.section .lead{color:var(--muted);margin:0 0 18px;line-height:1.7}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:rgba(255,255,255,.88);border:1px solid rgba(11,16,32,.10);border-radius:var(--radius);box-shadow:0 8px 28px rgba(10,18,32,.07);overflow:hidden}
+.card-inner{padding:22px}
+.team-head{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.flag{font-size:36px} .team-title{font-size:24px;font-weight:900;letter-spacing:-.03em}
+.badge{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:7px 10px;font-size:12px;font-weight:800;border:1px solid var(--line);background:#fff}
+.badge.green{color:#1b7b24;background:rgba(60,172,59,.11);border-color:rgba(60,172,59,.28)}
+.badge.red{color:#a31118;background:rgba(230,29,37,.10);border-color:rgba(230,29,37,.25)}
+.badge.blue{color:#1d2d85;background:rgba(42,57,141,.10);border-color:rgba(42,57,141,.25)}
+.kpi-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:16px}
+.kpi{padding:12px;border-radius:16px;background:#f6f7f3;border:1px solid rgba(11,16,32,.06)}
+.kpi span{display:block;font-size:12px;color:var(--muted);font-weight:700} .kpi b{display:block;font-size:20px;margin-top:4px}
+.small{font-size:13px;color:var(--muted);line-height:1.6}
+.match-strip{display:grid;gap:8px;margin-top:14px}
+.mini-match{display:grid;grid-template-columns:100px 1fr auto;gap:12px;align-items:center;padding:10px;border-radius:14px;background:white;border:1px solid rgba(11,16,32,.08)}
+.bar{height:10px;background:#e7e9e6;border-radius:999px;overflow:hidden;margin-top:5px} .bar i{display:block;height:100%;background:linear-gradient(90deg,var(--green),var(--blue));border-radius:999px}
+.table-wrap{overflow:auto;border-radius:24px;background:white;border:1px solid rgba(11,16,32,.10);box-shadow:0 8px 28px rgba(10,18,32,.07)}
+table{width:100%;border-collapse:collapse;min-width:1100px} th,td{padding:14px 16px;border-bottom:1px solid rgba(11,16,32,.08);text-align:left;vertical-align:middle} th{position:sticky;top:0;background:#0b1020;color:white;font-size:12px;letter-spacing:.06em;text-transform:uppercase;z-index:1} td{font-size:14px} tr:hover td{background:#fafbf7}
+.outcome-row{display:flex;align-items:center;gap:10px;min-width:250px} .outcome-name{width:112px;font-weight:800} .probbar{height:9px;flex:1;background:#e7e9e6;border-radius:999px;overflow:hidden} .probbar i{display:block;height:100%;background:linear-gradient(90deg,var(--red),var(--gold),var(--green))}
+.value-pos{color:#0b7a22;font-weight:900} .value-neg{color:#9b1d20;font-weight:900} .value-neutral{color:var(--muted);font-weight:900}
+.match-cards{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.match-card{padding:20px;border-radius:24px;background:white;border:1px solid rgba(11,16,32,.10);box-shadow:0 8px 28px rgba(10,18,32,.06)}
+.match-top{display:flex;justify-content:space-between;gap:10px;align-items:flex-start;margin-bottom:12px} .match-teams{font-size:22px;font-weight:950;letter-spacing:-.03em}
+.outcomes{display:grid;gap:9px} .outcome-card{display:grid;grid-template-columns:140px 90px 90px 1fr 80px;gap:8px;align-items:center;padding:10px;border-radius:14px;background:#f7f8f5;border:1px solid rgba(11,16,32,.06)}
+.squad-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+details.squad{background:white;border:1px solid rgba(11,16,32,.10);border-radius:24px;box-shadow:0 8px 28px rgba(10,18,32,.06);overflow:hidden}
+details.squad summary{cursor:pointer;list-style:none;padding:22px;font-size:22px;font-weight:950;display:flex;align-items:center;justify-content:space-between} details.squad summary::-webkit-details-marker{display:none}
+.status-box{margin:0 22px 18px;padding:14px;border-left:4px solid var(--red);background:#fff7f6;border-radius:12px;color:#5b2222;line-height:1.65}
+.player-table{width:100%;min-width:0} .player-table th{background:#f0f2ec;color:#1a1f28;position:static} .player-table td,.player-table th{padding:10px 12px}
+.pos{font-weight:950;color:var(--blue)}
+.sources{background:#0b1020;color:rgba(255,255,255,.84);padding:34px 0;margin-top:28px} .sources a{color:white} .sources li{margin:.45em 0;line-height:1.65}
+.disclaimer{border:1px solid rgba(230,29,37,.25);background:rgba(230,29,37,.07);color:#561416;padding:14px 16px;border-radius:18px;line-height:1.7}
+.legend{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0 0} .swatch{width:13px;height:13px;border-radius:50%;display:inline-block;margin-right:6px;vertical-align:-2px}
+.hide{display:none!important}
+@media(max-width:1050px){.hero-grid,.cards,.match-cards,.squad-grid{grid-template-columns:1fr 1fr}.outcome-card{grid-template-columns:110px 70px 78px 1fr 72px}}
+
+.bet-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:18px;align-items:stretch}.bet-box{background:linear-gradient(145deg,rgba(60,172,59,.13),rgba(42,57,141,.08));border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}.bet-box h3{margin:0 0 10px;font-size:22px}.bet-amount{font-size:44px;font-weight:1000;letter-spacing:-.05em;color:var(--blue);margin:6px 0}.bet-note{border-left:5px solid var(--red);padding:10px 12px;background:rgba(230,29,37,.07);border-radius:12px;color:#3a1217}.bet-list{display:grid;gap:10px;margin-top:14px}.bet-item{display:grid;grid-template-columns:84px 1fr 92px;gap:12px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px}.stake{font-weight:1000;font-size:20px;color:var(--green)}.trigger{font-size:12px;color:var(--muted)}.threshold-table td:nth-child(4),.threshold-table td:nth-child(5){font-weight:900}.no-bet{color:#b1212a;font-weight:900}.yes-bet{color:#147a2e;font-weight:900}.source-pill{display:inline-flex;align-items:center;gap:6px;border-radius:999px;border:1px solid var(--line);background:#fff;padding:6px 10px;font-size:12px;font-weight:800;color:var(--muted);margin:0 6px 6px 0}
+.control-row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:8px 0 14px}.control-row label,.calc-card label{font-weight:900;color:var(--charcoal)}.control-row input,.calc-card input{border:1px solid var(--line);border-radius:14px;padding:10px 12px;font-size:16px;background:white;max-width:150px}.calc-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}.calc-card{background:rgba(255,255,255,.94);border:1px solid rgba(11,16,32,.10);border-radius:18px;padding:14px}.calc-top{display:flex;align-items:center;justify-content:space-between;gap:10px}.calc-top b{font-size:17px}.calc-top span{background:var(--ink);color:white;border-radius:999px;padding:5px 9px;font-size:12px;font-weight:900}.calc-result{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}.calc-result span,.summary-panel div{background:#f6f7f3;border:1px solid rgba(11,16,32,.06);border-radius:14px;padding:10px;font-size:12px;color:var(--muted);font-weight:800}.calc-result b,.summary-panel b{display:block;color:var(--ink);font-size:18px;margin-top:3px}.reserve-card{background:linear-gradient(145deg,#fff,rgba(209,212,209,.34))}.summary-panel{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:14px}.summary-panel b.positive{color:#147a2e}.summary-panel b.negative{color:#b1212a}.rule-list{padding-left:20px;line-height:1.75}.rule-list li{margin:.45em 0}.stake-calculator{background:linear-gradient(145deg,rgba(60,172,59,.16),rgba(42,57,141,.11),rgba(230,29,37,.06))}
+@media(max-width:720px){.hero-inner{padding:28px}.hero-grid,.cards,.match-cards,.squad-grid,.bet-grid{grid-template-columns:1fr}.kpi-grid{grid-template-columns:1fr 1fr}.mini-match{grid-template-columns:1fr}.outcome-card,.bet-item{grid-template-columns:1fr;gap:6px}.outcome-card .probbar{grid-column:1 / -1}}
+
+.market-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:18px;align-items:start}.market-panel{background:rgba(255,255,255,.92);border:1px solid rgba(11,16,32,.10);border-radius:var(--radius);box-shadow:0 8px 28px rgba(10,18,32,.07);padding:20px}.market-panel h3{margin:0 0 10px;font-size:22px}.portfolio-controls{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:12px 0}.portfolio-controls input{border:1px solid var(--line);border-radius:14px;padding:10px 12px;font-size:16px;background:white;max-width:150px}.market-option{display:grid;grid-template-columns:78px 1.2fr 88px 110px 110px 92px;gap:10px;align-items:center;padding:12px;border:1px solid rgba(11,16,32,.08);border-radius:18px;background:#fff;margin-bottom:10px}.market-option:hover{box-shadow:0 10px 26px rgba(10,18,32,.08)}.market-cat{font-size:12px;font-weight:950;color:white;background:var(--blue);border-radius:999px;padding:6px 9px;text-align:center}.market-cat.group{background:var(--green)}.market-cat.champion{background:var(--red)}.market-name{font-weight:950}.market-meta{font-size:12px;color:var(--muted);line-height:1.45}.market-option input[type="number"]{width:92px;border:1px solid var(--line);border-radius:12px;padding:8px 10px}.market-stake{font-weight:1000;color:var(--green);font-size:18px}.market-status{font-weight:950;border-radius:999px;padding:6px 9px;text-align:center;font-size:12px}.market-status.go{color:#147a2e;background:rgba(60,172,59,.13)}.market-status.stop{color:#b1212a;background:rgba(230,29,37,.10)}.market-summary{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:12px}.market-summary div{background:#f6f7f3;border:1px solid rgba(11,16,32,.06);border-radius:14px;padding:10px;font-size:12px;color:var(--muted);font-weight:800}.market-summary b{display:block;color:var(--ink);font-size:18px;margin-top:3px}.portfolio-note{line-height:1.75;color:var(--muted);font-size:14px}.matrix-table td:nth-child(5),.matrix-table td:nth-child(6),.matrix-table td:nth-child(7){font-weight:900}.tier-chip{display:inline-flex;border-radius:999px;padding:6px 10px;font-size:12px;font-weight:900;border:1px solid var(--line);background:#fff}.tier-chip.best{color:#147a2e;background:rgba(60,172,59,.13);border-color:rgba(60,172,59,.25)}.tier-chip.ok{color:#1d2d85;background:rgba(42,57,141,.10);border-color:rgba(42,57,141,.20)}.tier-chip.bad{color:#b1212a;background:rgba(230,29,37,.10);border-color:rgba(230,29,37,.18)}.market-switches{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.market-switches button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:9px 12px;font-weight:900;cursor:pointer}.market-switches button.active{background:var(--ink);color:#fff}@media(max-width:1000px){.market-grid{grid-template-columns:1fr}.market-option{grid-template-columns:1fr 1fr}.market-summary{grid-template-columns:1fr 1fr}}@media(max-width:720px){.market-option{grid-template-columns:1fr}.market-summary{grid-template-columns:1fr}}
+
+
+
+/* v6 layout fix: keep betting option rows readable and avoid compressed Chinese text */
+.market-grid{
+  grid-template-columns:minmax(0,1.15fr) minmax(420px,.85fr);
+  gap:22px;
+  align-items:start;
+}
+.market-panel{overflow:hidden;}
+.market-option{
+  display:grid;
+  grid-template-columns:auto minmax(280px,1fr) auto auto;
+  grid-template-areas:
+    "cat name stake status"
+    "cat detail odds status";
+  gap:10px 16px;
+  align-items:center;
+  padding:16px 18px;
+  margin-bottom:12px;
+}
+.market-option > .market-cat{
+  grid-area:cat;
+  min-width:74px;
+  align-self:start;
+  margin-top:2px;
+  white-space:nowrap;
+}
+.market-option > div:nth-child(2){grid-area:name;min-width:0;}
+.market-option > div:nth-child(3){grid-area:detail;min-width:0;}
+.market-option > label.market-meta{
+  grid-area:odds;
+  display:flex;
+  align-items:center;
+  gap:10px;
+  white-space:nowrap;
+}
+.market-option > label.market-meta br{display:none;}
+.market-option > .market-stake{
+  grid-area:stake;
+  white-space:nowrap;
+  font-size:22px;
+  text-align:right;
+}
+.market-option > .market-status{
+  grid-area:status;
+  white-space:nowrap;
+  min-width:86px;
+}
+.market-name{
+  white-space:normal;
+  word-break:keep-all;
+  overflow-wrap:normal;
+  line-height:1.35;
+  font-size:17px;
+}
+.market-meta{
+  word-break:keep-all;
+  overflow-wrap:normal;
+}
+.market-option input[type="number"]{width:106px;}
+.table-wrap{overflow-x:auto;}
+.matrix-table{min-width:760px;}
+@media(max-width:1220px){
+  .market-grid{grid-template-columns:1fr;}
+  .market-option{grid-template-columns:auto minmax(260px,1fr) auto auto;}
+}
+@media(max-width:760px){
+  .market-option{
+    grid-template-columns:1fr auto;
+    grid-template-areas:
+      "cat status"
+      "name name"
+      "detail detail"
+      "odds stake";
+    gap:10px;
+  }
+  .market-option > .market-cat{align-self:center;}
+  .market-option > .market-stake{text-align:left;}
+  .market-option > label.market-meta{justify-content:space-between;}
+  .market-summary{grid-template-columns:1fr 1fr;}
+}
+@media(max-width:520px){.market-summary{grid-template-columns:1fr}.portfolio-controls input{max-width:130px}}
+
+</style>
+</head>
+<body>
+<div class="hero container">
+  <div class="hero-inner">
+    <div class="kicker">FIFA 2026 Betting Intelligence · Taiwan Time</div>
+    <h1>六大熱門下注評估儀表板</h1>
+    <p>整合六隊小組賽逐場勝率、英式/十進制賠率、勝率賠率比、球員名單與即時現況，並加入可調整下注金額與台灣運彩盤口判讀。</p>
+    <div class="hero-grid">
+      <div class="hero-stat"><span>模型冠軍第一</span><b>西班牙 16.1%</b></div>
+      <div class="hero-stat"><span>小組賽最硬首戰</span><b>巴西 對 摩洛哥</b></div>
+      <div class="hero-stat"><span>最大單場熱門</span><b>巴西 對 海地 89.0%</b></div>
+      <div class="hero-stat"><span>台灣時間換算</span><b>英國時間 + 7 小時</b></div>
+    </div>
+  </div>
+</div>
+<nav class="nav"><div class="container"><div class="tabs" id="tabs"></div><input class="search" id="search" placeholder="搜尋球隊、對手、球員、城市，例如 西班牙、梅西、邁阿密"></div></nav>
+<main class="container">
+<section class="section">
+  <h2>投注判斷總覽</h2>
+  <p class="lead">冠軍盤以 Opta 模型機率對照市場賠率。小組賽逐場則以 Oddschecker AI 機率；若頁面未提供 AI 機率，使用三向賠率去水後的莊家隱含勝率。</p>
+  <div class="disclaimer">下注風險提醒：本頁只做資料整理與機率推估，不保證賽果，也不是投注指示。賠率會即時變動，實際下單前必須再次核對盤口、陣容與傷停。</div>
+  <div class="cards" id="teamCards"></div>
+</section>
+<section class="section" id="taiwanLottery">
+  <h2>台灣運彩下注試算 × 可調整本金</h2>
+  <p class="lead">你偏好「不要追高賠率，能有小利就好」，所以這版改成低波動策略：避開冠軍長期盤與冷門高賠，優先看小組賽強隊單關。台灣運彩官方頁面為即時動態盤口，請把你看到的實際十進制賠率填進下方試算。</p>
+  <div class="bet-grid">
+    <div class="bet-box stake-calculator">
+      <h3>保守小利配置計算器</h3>
+      <div class="control-row">
+        <label>總下注金額 NT$ <input id="bankrollInput" type="number" min="100" step="100" value="1000"></label>
+        <button class="ghost-btn" type="button" data-bankroll="500">500</button>
+        <button class="ghost-btn" type="button" data-bankroll="1000">1,000</button>
+        <button class="ghost-btn" type="button" data-bankroll="2000">2,000</button>
+      </div>
+      <div class="bet-note">核心原則：只下單關、不過關、不補單追損。目標是降低波動，不是保證獲利；若實際賠率低於建議底線，就寧可不下或縮小。</div>
+      <div class="calc-grid" id="calcGrid">
+        <div class="calc-card" data-key="argentina">
+          <div class="calc-top"><b>阿根廷 勝 阿爾及利亞</b><span>45%</span></div>
+          <p class="small">模型勝率 73.0%，建議底線賠率 ≥ 1.37；目前試算採 1.40。</p>
+          <label>台灣運彩賠率 <input class="odds-input" data-key="argentina" type="number" min="1.01" step="0.01" value="1.40"></label>
+          <div class="calc-result"><span>下注 <b id="stake-argentina">NT$0</b></span><span>中獎返還 <b id="return-argentina">NT$0</b></span></div>
+        </div>
+        <div class="calc-card" data-key="france">
+          <div class="calc-top"><b>法國 勝 塞內加爾</b><span>35%</span></div>
+          <p class="small">模型勝率 68.0%，建議底線賠率 ≥ 1.47；目前試算採 1.48。</p>
+          <label>台灣運彩賠率 <input class="odds-input" data-key="france" type="number" min="1.01" step="0.01" value="1.48"></label>
+          <div class="calc-result"><span>下注 <b id="stake-france">NT$0</b></span><span>中獎返還 <b id="return-france">NT$0</b></span></div>
+        </div>
+        <div class="calc-card" data-key="england">
+          <div class="calc-top"><b>英格蘭 勝 克羅埃西亞</b><span>15%</span></div>
+          <p class="small">模型勝率 58.0%，建議底線賠率 ≥ 1.72；目前試算採 1.75。這張波動比前兩張大。</p>
+          <label>台灣運彩賠率 <input class="odds-input" data-key="england" type="number" min="1.01" step="0.01" value="1.75"></label>
+          <div class="calc-result"><span>下注 <b id="stake-england">NT$0</b></span><span>中獎返還 <b id="return-england">NT$0</b></span></div>
+        </div>
+        <div class="calc-card reserve-card">
+          <div class="calc-top"><b>保留現金／等先發</b><span>5%</span></div>
+          <p class="small">用來避免一次打光，或等首發名單、傷停與盤口變化後再判斷。</p>
+          <div class="calc-result"><span>保留 <b id="stake-reserve">NT$0</b></span><span>不承擔賽果風險</span></div>
+        </div>
+      </div>
+      <div class="summary-panel">
+        <div><span>實際下注</span><b id="totalStake">NT$0</b></div>
+        <div><span>若三張全中，總返還</span><b id="allWinReturn">NT$0</b></div>
+        <div><span>扣回本金後</span><b id="allWinProfit">NT$0</b></div>
+        <div><span>若只中前兩張</span><b id="mainWinProfit">NT$0</b></div>
+      </div>
+    </div>
+    <div class="bet-box">
+      <h3>這種「小利型」下注怎麼下比較好？</h3>
+      <ol class="rule-list">
+        <li><b>先排除冠軍盤：</b>西班牙、法國、英格蘭冠軍賠率在台灣運彩公開報導中偏低，等待時間長、變數也多。</li>
+        <li><b>優先單關：</b>阿根廷勝阿爾及利亞、法國勝塞內加爾、英格蘭勝克羅埃西亞，是本頁資料中兼具勝率與賠率的三張。</li>
+        <li><b>不過關：</b>過關會讓「看起來容易賺一點」變成必須全中；若目標是小利，單關比串關更符合風險控制。</li>
+        <li><b>有底線：</b>阿根廷低於 1.37、法國低於 1.47、英格蘭低於 1.72，就不要硬下原金額。</li>
+      </ol>
+      <div class="table-wrap"><table class="threshold-table"><thead><tr><th>下注選項</th><th>勝率</th><th>建議底線</th><th>定位</th></tr></thead><tbody>
+        <tr><td>阿根廷 勝 阿爾及利亞</td><td>73.0%</td><td>1.37</td><td class="yes-bet">主力單關</td></tr>
+        <tr><td>法國 勝 塞內加爾</td><td>68.0%</td><td>1.47</td><td class="yes-bet">主力單關</td></tr>
+        <tr><td>英格蘭 勝 克羅埃西亞</td><td>58.0%</td><td>1.72</td><td>小注增益</td></tr>
+        <tr><td>西班牙 勝 維德角</td><td>86.0%</td><td>1.16</td><td>太低賠時不划算</td></tr>
+        <tr><td>法國 勝 伊拉克</td><td>85.8%</td><td>1.17</td><td>可等臨場</td></tr>
+      </tbody></table></div>
+      <p class="small"><span class="source-pill">官方盤口請即時核對</span><span class="source-pill">單關優先</span><span class="source-pill">不保證獲利</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="marketPortfolio">
+  <h2>小組盤 × 冠軍盤加入投注選項</h2>
+  <p class="lead">這一區把投注分成三層：小組賽單場是短期主力，小組第一是中期輔助，冠軍盤只做極小比例或觀察。請把台灣運彩實際看到的十進制賠率填入，網站會用「模型公平賠率」判斷是否達到可下注底線。</p>
+  <div class="market-grid">
+    <div class="market-panel">
+      <h3>三層配置試算器</h3>
+      <div class="portfolio-controls">
+        <label><b>總下注金額 NT$</b> <input id="portfolioBankroll" type="number" min="100" step="100" value="1000"></label>
+        <button class="ghost-btn" type="button" data-portfolio-bankroll="500">500</button>
+        <button class="ghost-btn" type="button" data-portfolio-bankroll="1000">1,000</button>
+        <button class="ghost-btn" type="button" data-portfolio-bankroll="2000">2,000</button>
+      </div>
+      <div class="market-switches" id="portfolioMode">
+        <button type="button" class="active" data-mode="conservative">保守小利</button>
+        <button type="button" data-mode="balanced">加入小組盤</button>
+        <button type="button" data-mode="longshot">少量冠軍盤</button>
+      </div>
+      <p class="portfolio-note">保守小利：以單場為主；加入小組盤：把部分本金轉到阿根廷/英格蘭小組第一；少量冠軍盤：僅在賠率達標時給阿根廷冠軍極小比例。未達底線的選項會自動轉為保留金。</p>
+      <div id="marketOptions"></div>
+      <div class="market-summary">
+        <div><span>實際下注</span><b id="marketStakeTotal">NT$0</b></div>
+        <div><span>自動保留</span><b id="marketReserve">NT$0</b></div>
+        <div><span>若啟用項目全中返還</span><b id="marketReturn">NT$0</b></div>
+        <div><span>扣回總本金</span><b id="marketProfit">NT$0</b></div>
+      </div>
+    </div>
+    <div class="market-panel">
+      <h3>我對小組盤與冠軍盤的結論</h3>
+      <p class="portfolio-note"><b>小組盤可以加入，但只挑價格沒有被壓爛的隊。</b>阿根廷 J 組第一、英格蘭 L 組第一比較適合納入保守配置；西班牙 H 組第一雖穩，但若台灣運彩賠率低於 1.33，報酬不足。</p>
+      <p class="portfolio-note"><b>冠軍盤不適合當主力。</b>台灣公開報導曾列西班牙 4.00、法國 4.25、英格蘭 5.00、阿根廷/巴西 6.25、葡萄牙 8.25；若目前仍接近這些數字，對照 Opta 機率大多偏低，最多只能小額娛樂。</p>
+      <div class="disclaimer">建議配置：單場 60–70%、小組盤 20–30%、冠軍盤 0–5%、保留 5–10%。你說「不是要高賠率，能賺錢就好」，所以冠軍盤不應該吃掉太多本金。</div>
+      <div class="table-wrap" style="margin-top:12px"><table class="matrix-table"><thead><tr><th>市場</th><th>投注選項</th><th>模型機率</th><th>公平賠率底線</th><th>台灣盤若低於</th><th>建議</th></tr></thead><tbody>
+        <tr><td>小組盤</td><td>阿根廷 J 組第一</td><td>73.0%</td><td>1.37</td><td>1.37</td><td><span class="tier-chip best">可當主力小組盤</span></td></tr>
+        <tr><td>小組盤</td><td>英格蘭 L 組第一</td><td>67.9%</td><td>1.47</td><td>1.47</td><td><span class="tier-chip ok">可小注</span></td></tr>
+        <tr><td>小組盤</td><td>西班牙 H 組第一</td><td>75.3%</td><td>1.33</td><td>1.33</td><td><span class="tier-chip ok">達標才下</span></td></tr>
+        <tr><td>小組盤</td><td>法國 I 組第一</td><td>60.3%</td><td>1.66</td><td>1.66</td><td><span class="tier-chip bad">通常偏熱</span></td></tr>
+        <tr><td>小組盤</td><td>葡萄牙 K 組第一</td><td>約 62.5% 市場去水</td><td>1.60</td><td>1.60</td><td><span class="tier-chip bad">哥倫比亞威脅大</span></td></tr>
+        <tr><td>小組盤</td><td>巴西 C 組第一</td><td>60.4%</td><td>1.66</td><td>1.66</td><td><span class="tier-chip bad">摩洛哥風險高</span></td></tr>
+        <tr><td>冠軍盤</td><td>阿根廷冠軍</td><td>10.4%</td><td>9.62</td><td>9.60</td><td><span class="tier-chip ok">唯一可觀察</span></td></tr>
+        <tr><td>冠軍盤</td><td>西班牙冠軍</td><td>16.1%</td><td>6.21</td><td>6.20</td><td><span class="tier-chip bad">4.00 不划算</span></td></tr>
+        <tr><td>冠軍盤</td><td>法國冠軍</td><td>13.0%</td><td>7.69</td><td>7.70</td><td><span class="tier-chip bad">4.25 不划算</span></td></tr>
+      </tbody></table></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="schedule">
+  <h2>六隊小組賽逐場勝率 × 賠率比</h2>
+  <p class="lead">勝率賠率比 = 模型勝率 × 十進制賠率。大於 1 代表該機率模型下的賠付高於公平賠率；小於 1 代表價格偏低。非 AI 場次為市場去水基準，不應被解讀為獨立價值盤。</p>
+  <div class="table-wrap"><table id="matchTable"><thead><tr><th>台灣時間</th><th>小組/場次</th><th>對戰</th><th>焦點隊勝率</th><th>焦點隊賠率</th><th>三向勝率/賠率</th><th>勝率賠率比</th><th>資料型態</th></tr></thead><tbody></tbody></table></div>
+</section>
+<section class="section">
+  <h2>逐場詳細對戰卡</h2>
+  <p class="lead">每張卡列出主勝、和局、客勝三向賠率與概率；右側 EV% 以勝率賠率比換算。</p>
+  <div class="match-cards" id="matchCards"></div>
+</section>
+<section class="section" id="players">
+  <h2>六隊球員資訊與現況</h2>
+  <p class="lead">名單以 FIFA 官方 Squad List 為底；傷病與狀態依 Reuters、Guardian 等賽前報導標註。預設展開西班牙與巴西，可依球隊打開查看完整 26 人。</p>
+  <div class="squad-grid" id="squadGrid"></div>
+</section>
+</main>
+<footer class="sources"><div class="container">
+  <h2>資料來源與方法</h2>
+  <ul>
+    <li>賽程與賠率：Oddschecker 各場 World Cup Win Market，部分場次有 AI Probability；其餘以英式賠率換算十進制後，做三向去水隱含機率。</li>
+    <li>冠軍模型與部分小組第一機率：Opta / The Analyst 25,000 次賽前模擬。</li>
+    <li>小組冠軍盤參考：Sports Illustrated / FanDuel 公開列出的各組勝出賠率；台灣運彩官方頁面為 JavaScript 動態盤，實際下單前需手動核對。</li>
+    <li>官方名單：FIFA World Cup 2026™ Squad Lists，Version 1，2026-06-10 01:34 UTC。</li>
+    <li>傷停與現況：Reuters、Guardian、FourFourTwo 賽前報導。</li>
+  </ul>
+</div></footer>
+<script id="data" type="application/json">{"teams": {"Spain": {"zh": "西班牙", "group": "H", "flag": "🇪🇸", "titleOdds": "5/1", "opta": 16.1, "style": "控球＋高位壓迫＋邊路爆破", "take": "冠軍盤最穩，若 Yamal / Nico Williams 健康，整體攻守結構最完整。", "risk": "邊路傷勢管理、淘汰賽遭遇低位防守時的破局效率。", "titleDecimal": 6.0, "titleImplied": 16.7, "titleDelta": -0.6, "avgGroupWin": 77.0, "minGroupWin": 58.4, "maxGroupWin": 86.5, "valueLabel": "接近合理"}, "France": {"zh": "法國", "group": "I", "flag": "🇫🇷", "titleOdds": "11/2", "opta": 13.0, "style": "轉換衝擊＋邊路爆點＋個人天賦", "take": "天賦上限最高，但小組強度較高，需小心挪威與塞內加爾。", "risk": "小組硬仗較多、Deschamps 末屆壓力、進攻選擇多但磨合要穩。", "titleDecimal": 6.5, "titleImplied": 15.4, "titleDelta": -2.4, "avgGroupWin": 68.7, "minGroupWin": 52.2, "maxGroupWin": 85.8, "valueLabel": "價格偏熱"}, "Argentina": {"zh": "阿根廷", "group": "J", "flag": "🇦🇷", "titleOdds": "10/1", "opta": 10.4, "style": "冠軍經驗＋中場壓迫＋前場效率", "take": "小組賽路徑友善，若 Messi / Lautaro / Julián 狀態穩，價值盤吸引力高。", "risk": "Balerdi 受傷退出、防線替補、核心年齡與連霸壓力。", "titleDecimal": 11.0, "titleImplied": 9.1, "titleDelta": 1.3, "avgGroupWin": 70.5, "minGroupWin": 58.0, "maxGroupWin": 80.4, "valueLabel": "接近合理"}, "England": {"zh": "英格蘭", "group": "L", "flag": "🏴", "titleOdds": "8/1", "opta": 11.2, "style": "高身價中前場＋定位球＋防守紀律", "take": "紙面陣容深，但開局對克羅埃西亞不是輕鬆局。", "risk": "Saka 阿基里斯腱傷勢管理、Bellingham / Kane / Saka 同場定位與大賽心理。", "titleDecimal": 9.0, "titleImplied": 11.1, "titleDelta": 0.1, "avgGroupWin": 68.9, "minGroupWin": 58.0, "maxGroupWin": 75.2, "valueLabel": "接近合理"}, "Portugal": {"zh": "葡萄牙", "group": "K", "flag": "🇵🇹", "titleOdds": "9/1", "opta": 7.0, "style": "技術中場＋邊後衛多功能＋穩定脊椎", "take": "前兩戰勝率高，末輪哥倫比亞是檢驗強度。", "risk": "Ronaldo 使用方式影響攻守節奏，若落入慢節奏會降低壓迫強度。", "titleDecimal": 10.0, "titleImplied": 10.0, "titleDelta": -3.0, "avgGroupWin": 65.9, "minGroupWin": 44.9, "maxGroupWin": 76.9, "valueLabel": "價格偏熱"}, "巴西": {"zh": "巴西", "group": "C", "flag": "🇧🇷", "titleOdds": "10/1", "opta": 6.6, "style": "前場個人能力＋Ancelotti 結構化調整", "take": "摩洛哥首戰是六隊中最危險的 opener 之一，巴西不是不能押，但波動最大。", "risk": "Wesley 受傷後右後衛未定、Neymar 小腿狀態、後場穩定度。", "titleDecimal": 11.0, "titleImplied": 9.1, "titleDelta": -2.5, "avgGroupWin": 71.2, "minGroupWin": 57.0, "maxGroupWin": 89.0, "valueLabel": "價格偏熱"}}, "team_order": ["Spain", "France", "Argentina", "England", "Portugal", "巴西"], "matches": [{"id": "BRA-MAR", "team": "巴西", "group": "C", "tw": "2026-06-14 05:00", "uk": "2026-06-13 22:00", "venue": "Philadelphia", "home": "巴西", "away": "Morocco", "sourceUrl": "https://www.oddschecker.com/football/world-cup/brazil-v-morocco/winner", "odds": {"巴西": "7/10", "Draw": "29/10", "Morocco": "23/5"}, "ai": {"巴西": 57, "Draw": 25, "Morocco": 18}, "outcomes": [{"outcome": "巴西", "fractional": "7/10", "decimal": 1.7, "probability": 57.0, "fairDecimal": 1.75, "valueRatio": 0.969, "evPct": -3.1, "probSource": "Oddschecker AI probability"}, {"outcome": "Draw", "fractional": "29/10", "decimal": 3.9, "probability": 25.0, "fairDecimal": 4.0, "valueRatio": 0.975, "evPct": -2.5, "probSource": "Oddschecker AI probability"}, {"outcome": "Morocco", "fractional": "23/5", "decimal": 5.6, "probability": 18.0, "fairDecimal": 5.56, "valueRatio": 1.008, "evPct": 0.8, "probSource": "Oddschecker AI probability"}], "favorite": "巴西", "focalProb": 57.0, "focalOdds": "7/10", "focalDecimal": 1.7, "focalValueRatio": 0.969, "focalEvPct": -3.1}, {"id": "BRA-HAI", "team": "巴西", "group": "C", "tw": "2026-06-20 07:30", "uk": "2026-06-20 00:30", "venue": "New York / New Jersey", "home": "巴西", "away": "Haiti", "sourceUrl": "https://www.oddschecker.com/football/world-cup/brazil-v-haiti/winner", "odds": {"巴西": "1/10", "Draw": "11/1", "Haiti": "33/1"}, "outcomes": [{"outcome": "巴西", "fractional": "1/10", "decimal": 1.1, "probability": 89.0, "fairDecimal": 1.12, "valueRatio": 0.979, "evPct": -2.1, "probSource": "Book-implied no-vig probability"}, {"outcome": "Draw", "fractional": "11/1", "decimal": 12.0, "probability": 8.2, "fairDecimal": 12.26, "valueRatio": 0.979, "evPct": -2.1, "probSource": "Book-implied no-vig probability"}, {"outcome": "Haiti", "fractional": "33/1", "decimal": 34.0, "probability": 2.9, "fairDecimal": 34.74, "valueRatio": 0.979, "evPct": -2.1, "probSource": "Book-implied no-vig probability"}], "favorite": "巴西", "focalProb": 89.0, "focalOdds": "1/10", "focalDecimal": 1.1, "focalValueRatio": 0.979, "focalEvPct": -2.1}, {"id": "SCO-BRA", "team": "巴西", "group": "C", "tw": "2026-06-25 05:00", "uk": "2026-06-24 22:00", "venue": "Miami", "home": "Scotland", "away": "巴西", "sourceUrl": "https://www.oddschecker.com/football/world-cup/scotland-v-brazil/winner", "odds": {"Scotland": "79/10", "Draw": "18/5", "巴西": "4/9"}, "outcomes": [{"outcome": "Scotland", "fractional": "79/10", "decimal": 8.9, "probability": 11.0, "fairDecimal": 9.1, "valueRatio": 0.978, "evPct": -2.2, "probSource": "Book-implied no-vig probability"}, {"outcome": "Draw", "fractional": "18/5", "decimal": 4.6, "probability": 21.3, "fairDecimal": 4.7, "valueRatio": 0.978, "evPct": -2.2, "probSource": "Book-implied no-vig probability"}, {"outcome": "巴西", "fractional": "4/9", "decimal": 1.444, "probability": 67.7, "fairDecimal": 1.48, "valueRatio": 0.978, "evPct": -2.2, "probSource": "Book-implied no-vig probability"}], "favorite": "巴西", "focalProb": 67.7, "focalOdds": "4/9", "focalDecimal": 1.444, "focalValueRatio": 0.978, "focalEvPct": -2.2}, {"id": "ESP-CPV", "team": "Spain", "group": "H", "tw": "2026-06-15 23:00", "uk": "2026-06-15 16:00", "venue": "Los Angeles", "home": "Spain", "away": "Cape Verde", "sourceUrl": "https://www.oddschecker.com/football/world-cup/spain-v-cape-verde/winner", "odds": {"Spain": "1/9", "Draw": "12/1", "Cape Verde": "28/1"}, "ai": {"Spain": 86, "Draw": 10, "Cape Verde": 3}, "outcomes": [{"outcome": "Spain", "fractional": "1/9", "decimal": 1.111, "probability": 86.0, "fairDecimal": 1.16, "valueRatio": 0.956, "evPct": -4.4, "probSource": "Oddschecker AI probability"}, {"outcome": "Draw", "fractional": "12/1", "decimal": 13.0, "probability": 10.0, "fairDecimal": 10.0, "valueRatio": 1.3, "evPct": 30.0, "probSource": "Oddschecker AI probability"}, {"outcome": "Cape Verde", "fractional": "28/1", "decimal": 29.0, "probability": 3.0, "fairDecimal": 33.33, "valueRatio": 0.87, "evPct": -13.0, "probSource": "Oddschecker AI probability"}], "favorite": "Spain", "focalProb": 86.0, "focalOdds": "1/9", "focalDecimal": 1.111, "focalValueRatio": 0.956, "focalEvPct": -4.4}, {"id": "ESP-KSA", "team": "Spain", "group": "H", "tw": "2026-06-21 23:00", "uk": "2026-06-21 16:00", "venue": "Vancouver", "home": "Spain", "away": "Saudi Arabia", "sourceUrl": "https://www.oddschecker.com/football/world-cup/spain-v-saudi-arabia/winner", "odds": {"Spain": "1/8", "Draw": "9/1", "Saudi Arabia": "25/1"}, "outcomes": [{"outcome": "Spain", "fractional": "1/8", "decimal": 1.125, "probability": 86.5, "fairDecimal": 1.16, "valueRatio": 0.973, "evPct": -2.7, "probSource": "Book-implied no-vig probability"}, {"outcome": "Draw", "fractional": "9/1", "decimal": 10.0, "probability": 9.7, "fairDecimal": 10.27, "valueRatio": 0.973, "evPct": -2.7, "probSource": "Book-implied no-vig probability"}, {"outcome": "Saudi Arabia", "fractional": "25/1", "decimal": 26.0, "probability": 3.7, "fairDecimal": 26.71, "valueRatio": 0.973, "evPct": -2.7, "probSource": "Book-implied no-vig probability"}], "favorite": "Spain", "focalProb": 86.5, "focalOdds": "1/8", "focalDecimal": 1.125, "focalValueRatio": 0.973, "focalEvPct": -2.7}, {"id": "URU-ESP", "team": "Spain", "group": "H", "tw": "2026-06-27 07:00", "uk": "2026-06-27 00:00", "venue": "Kansas City", "home": "Uruguay", "away": "Spain", "sourceUrl": "https://www.oddschecker.com/football/world-cup/uruguay-v-spain/winner", "odds": {"Uruguay": "9/2", "Draw": "3/1", "Spain": "13/20"}, "outcomes": [{"outcome": "Uruguay", "fractional": "9/2", "decimal": 5.5, "probability": 17.5, "fairDecimal": 5.71, "valueRatio": 0.964, "evPct": -3.6, "probSource": "Book-implied no-vig probability"}, {"outcome": "Draw", "fractional": "3/1", "decimal": 4.0, "probability": 24.1, "fairDecimal": 4.15, "valueRatio": 0.964, "evPct": -3.6, "probSource": "Book-implied no-vig probability"}, {"outcome": "Spain", "fractional": "13/20", "decimal": 1.65, "probability": 58.4, "fairDecimal": 1.71, "valueRatio": 0.964, "evPct": -3.6, "probSource": "Book-implied no-vig probability"}], "favorite": "Spain", "focalProb": 58.4, "focalOdds": "13/20", "focalDecimal": 1.65, "focalValueRatio": 0.964, "focalEvPct": -3.6}, {"id": "FRA-SEN", "team": "France", "group": "I", "tw": "2026-06-17 02:00", "uk": "2026-06-16 19:00", "venue": "East Rutherford", "home": "France", "away": "Senegal", "sourceUrl": "https://www.oddschecker.com/football/world-cup/france-v-senegal/winner", "odds": {"France": "10/21", "Draw": "7/2", "Senegal": "7/1"}, "ai": {"France": 68, "Draw": 20, "Senegal": 11}, "outcomes": [{"outcome": "France", "fractional": "10/21", "decimal": 1.476, "probability": 68.0, "fairDecimal": 1.47, "valueRatio": 1.004, "evPct": 0.4, "probSource": "Oddschecker AI probability"}, {"outcome": "Draw", "fractional": "7/2", "decimal": 4.5, "probability": 20.0, "fairDecimal": 5.0, "valueRatio": 0.9, "evPct": -10.0, "probSource": "Oddschecker AI probability"}, {"outcome": "Senegal", "fractional": "7/1", "decimal": 8.0, "probability": 11.0, "fairDecimal": 9.09, "valueRatio": 0.88, "evPct": -12.0, "probSource": "Oddschecker AI probability"}], "favorite": "France", "focalProb": 68.0, "focalOdds": "10/21", "focalDecimal": 1.476, "focalValueRatio": 1.004, "focalEvPct": 0.4}, {"id": "FRA-IRQ", "team": "France", "group": "I", "tw": "2026-06-23 04:00", "uk": "2026-06-22 21:00", "venue": "Los Angeles", "home": "France", "away": "Iraq", "sourceUrl": "https://www.oddschecker.com/football/world-cup/france-v-iraq/winner", "odds": {"France": "2/13", "Draw": "17/2", "Iraq": "25/1"}, "outcomes": [{"outcome": "France", "fractional": "2/13", "decimal": 1.154, "probability": 85.8, "fairDecimal": 1.17, "valueRatio": 0.99, "evPct": -1.0, "probSource": "Book-implied no-vig probability"}, {"outcome": "Draw", "fractional": "17/2", "decimal": 9.5, "probability": 10.4, "fairDecimal": 9.6, "valueRatio": 0.99, "evPct": -1.0, "probSource": "Book-implied no-vig probability"}, {"outcome": "Iraq", "fractional": "25/1", "decimal": 26.0, "probability": 3.8, "fairDecimal": 26.27, "valueRatio": 0.99, "evPct": -1.0, "probSource": "Book-implied no-vig probability"}], "favorite": "France", "focalProb": 85.8, "focalOdds": "2/13", "focalDecimal": 1.154, "focalValueRatio": 0.99, "focalEvPct": -1.0}, {"id": "NOR-FRA", "team": "France", "group": "I", "tw": "2026-06-27 02:00", "uk": "2026-06-26 19:00", "venue": "Dallas", "home": "Norway", "away": "France", "sourceUrl": "https://www.oddschecker.com/football/world-cup/norway-v-france/winner", "odds": {"Norway": "7/2", "Draw": "13/5", "France": "5/6"}, "outcomes": [{"outcome": "Norway", "fractional": "7/2", "decimal": 4.5, "probability": 21.3, "fairDecimal": 4.7, "valueRatio": 0.957, "evPct": -4.3, "probSource": "Book-implied no-vig probability"}, {"outcome": "Draw", "fractional": "13/5", "decimal": 3.6, "probability": 26.6, "fairDecimal": 3.76, "valueRatio": 0.957, "evPct": -4.3, "probSource": "Book-implied no-vig probability"}, {"outcome": "France", "fractional": "5/6", "decimal": 1.833, "probability": 52.2, "fairDecimal": 1.92, "valueRatio": 0.957, "evPct": -4.3, "probSource": "Book-implied no-vig probability"}], "favorite": "France", "focalProb": 52.2, "focalOdds": "5/6", "focalDecimal": 1.833, "focalValueRatio": 0.957, "focalEvPct": -4.3}, {"id": "ARG-ALG", "team": "Argentina", "group": "J", "tw": "2026-06-17 08:00", "uk": "2026-06-17 01:00", "venue": "Kansas City", "home": "Argentina", "away": "Algeria", "sourceUrl": "https://www.oddschecker.com/football/world-cup/argentina-v-algeria/winner", "odds": {"Argentina": "2/5", "Draw": "19/5", "Algeria": "17/2"}, "ai": {"Argentina": 73, "Draw": 18, "Algeria": 9}, "outcomes": [{"outcome": "Argentina", "fractional": "2/5", "decimal": 1.4, "probability": 73.0, "fairDecimal": 1.37, "valueRatio": 1.022, "evPct": 2.2, "probSource": "Oddschecker AI probability"}, {"outcome": "Draw", "fractional": "19/5", "decimal": 4.8, "probability": 18.0, "fairDecimal": 5.56, "valueRatio": 0.864, "evPct": -13.6, "probSource": "Oddschecker AI probability"}, {"outcome": "Algeria", "fractional": "17/2", "decimal": 9.5, "probability": 9.0, "fairDecimal": 11.11, "valueRatio": 0.855, "evPct": -14.5, "probSource": "Oddschecker AI probability"}], "favorite": "Argentina", "focalProb": 73.0, "focalOdds": "2/5", "focalDecimal": 1.4, "focalValueRatio": 1.022, "focalEvPct": 2.2}, {"id": "ARG-AUT", "team": "Argentina", "group": "J", "tw": "2026-06-23 00:00", "uk": "2026-06-22 17:00", "venue": "Atlanta", "home": "Argentina", "away": "Austria", "sourceUrl": "https://www.oddschecker.com/football/world-cup/argentina-v-austria/winner", "odds": {"Argentina": "4/6", "Draw": "29/10", "Austria": "23/5"}, "outcomes": [{"outcome": "Argentina", "fractional": "4/6", "decimal": 1.667, "probability": 58.0, "fairDecimal": 1.72, "valueRatio": 0.966, "evPct": -3.4, "probSource": "Book-implied no-vig probability"}, {"outcome": "Draw", "fractional": "29/10", "decimal": 3.9, "probability": 24.8, "fairDecimal": 4.04, "valueRatio": 0.966, "evPct": -3.4, "probSource": "Book-implied no-vig probability"}, {"outcome": "Austria", "fractional": "23/5", "decimal": 5.6, "probability": 17.3, "fairDecimal": 5.8, "valueRatio": 0.966, "evPct": -3.4, "probSource": "Book-implied no-vig probability"}], "favorite": "Argentina", "focalProb": 58.0, "focalOdds": "4/6", "focalDecimal": 1.667, "focalValueRatio": 0.966, "focalEvPct": -3.4}, {"id": "JOR-ARG", "team": "Argentina", "group": "J", "tw": "2026-06-28 09:00", "uk": "2026-06-28 02:00", "venue": "San Francisco Bay Area", "home": "Jordan", "away": "Argentina", "sourceUrl": "https://www.oddschecker.com/football/world-cup/jordan-v-argentina/winner", "odds": {"Jordan": "33/2", "Draw": "6/1", "Argentina": "11/50"}, "outcomes": [{"outcome": "Jordan", "fractional": "33/2", "decimal": 17.5, "probability": 5.6, "fairDecimal": 17.84, "valueRatio": 0.981, "evPct": -1.9, "probSource": "Book-implied no-vig probability"}, {"outcome": "Draw", "fractional": "6/1", "decimal": 7.0, "probability": 14.0, "fairDecimal": 7.14, "valueRatio": 0.981, "evPct": -1.9, "probSource": "Book-implied no-vig probability"}, {"outcome": "Argentina", "fractional": "11/50", "decimal": 1.22, "probability": 80.4, "fairDecimal": 1.24, "valueRatio": 0.981, "evPct": -1.9, "probSource": "Book-implied no-vig probability"}], "favorite": "Argentina", "focalProb": 80.4, "focalOdds": "11/50", "focalDecimal": 1.22, "focalValueRatio": 0.981, "focalEvPct": -1.9}, {"id": "POR-COD", "team": "Portugal", "group": "K", "tw": "2026-06-18 00:00", "uk": "2026-06-17 17:00", "venue": "Houston", "home": "Portugal", "away": "DR Congo", "sourceUrl": "https://www.oddschecker.com/football/world-cup/portugal-v-dr-congo/winner", "odds": {"Portugal": "2/7", "Draw": "5/1", "DR Congo": "12/1"}, "ai": {"Portugal": 76, "Draw": 15, "DR Congo": 9}, "outcomes": [{"outcome": "Portugal", "fractional": "2/7", "decimal": 1.286, "probability": 76.0, "fairDecimal": 1.32, "valueRatio": 0.977, "evPct": -2.3, "probSource": "Oddschecker AI probability"}, {"outcome": "Draw", "fractional": "5/1", "decimal": 6.0, "probability": 15.0, "fairDecimal": 6.67, "valueRatio": 0.9, "evPct": -10.0, "probSource": "Oddschecker AI probability"}, {"outcome": "DR Congo", "fractional": "12/1", "decimal": 13.0, "probability": 9.0, "fairDecimal": 11.11, "valueRatio": 1.17, "evPct": 17.0, "probSource": "Oddschecker AI probability"}], "favorite": "Portugal", "focalProb": 76.0, "focalOdds": "2/7", "focalDecimal": 1.286, "focalValueRatio": 0.977, "focalEvPct": -2.3}, {"id": "POR-UZB", "team": "Portugal", "group": "K", "tw": "2026-06-24 00:00", "uk": "2026-06-23 17:00", "venue": "Houston", "home": "Portugal", "away": "Uzbekistan", "sourceUrl": "https://www.oddschecker.com/football/world-cup/portugal-v-uzbekistan/winner", "odds": {"Portugal": "4/15", "Draw": "11/2", "Uzbekistan": "11/1"}, "outcomes": [{"outcome": "Portugal", "fractional": "4/15", "decimal": 1.267, "probability": 76.9, "fairDecimal": 1.3, "valueRatio": 0.974, "evPct": -2.6, "probSource": "Book-implied no-vig probability"}, {"outcome": "Draw", "fractional": "11/2", "decimal": 6.5, "probability": 15.0, "fairDecimal": 6.67, "valueRatio": 0.974, "evPct": -2.6, "probSource": "Book-implied no-vig probability"}, {"outcome": "Uzbekistan", "fractional": "11/1", "decimal": 12.0, "probability": 8.1, "fairDecimal": 12.32, "valueRatio": 0.974, "evPct": -2.6, "probSource": "Book-implied no-vig probability"}], "favorite": "Portugal", "focalProb": 76.9, "focalOdds": "4/15", "focalDecimal": 1.267, "focalValueRatio": 0.974, "focalEvPct": -2.6}, {"id": "COL-POR", "team": "Portugal", "group": "K", "tw": "2026-06-28 06:30", "uk": "2026-06-27 23:30", "venue": "Miami", "home": "Colombia", "away": "Portugal", "sourceUrl": "https://www.oddschecker.com/football/world-cup/colombia-v-portugal/winner", "odds": {"Colombia": "5/2", "Draw": "5/2", "Portugal": "23/20"}, "outcomes": [{"outcome": "Colombia", "fractional": "5/2", "decimal": 3.5, "probability": 27.6, "fairDecimal": 3.63, "valueRatio": 0.965, "evPct": -3.5, "probSource": "Book-implied no-vig probability"}, {"outcome": "Draw", "fractional": "5/2", "decimal": 3.5, "probability": 27.6, "fairDecimal": 3.63, "valueRatio": 0.965, "evPct": -3.5, "probSource": "Book-implied no-vig probability"}, {"outcome": "Portugal", "fractional": "23/20", "decimal": 2.15, "probability": 44.9, "fairDecimal": 2.23, "valueRatio": 0.965, "evPct": -3.5, "probSource": "Book-implied no-vig probability"}], "favorite": "Portugal", "focalProb": 44.9, "focalOdds": "23/20", "focalDecimal": 2.15, "focalValueRatio": 0.965, "focalEvPct": -3.5}, {"id": "ENG-CRO", "team": "England", "group": "L", "tw": "2026-06-18 03:00", "uk": "2026-06-17 20:00", "venue": "Dallas", "home": "England", "away": "Croatia", "sourceUrl": "https://www.oddschecker.com/football/world-cup/england-v-croatia/winner", "odds": {"England": "3/4", "Draw": "29/10", "Croatia": "17/4"}, "ai": {"England": 58, "Draw": 21, "Croatia": 21}, "outcomes": [{"outcome": "England", "fractional": "3/4", "decimal": 1.75, "probability": 58.0, "fairDecimal": 1.72, "valueRatio": 1.015, "evPct": 1.5, "probSource": "Oddschecker AI probability"}, {"outcome": "Draw", "fractional": "29/10", "decimal": 3.9, "probability": 21.0, "fairDecimal": 4.76, "valueRatio": 0.819, "evPct": -18.1, "probSource": "Oddschecker AI probability"}, {"outcome": "Croatia", "fractional": "17/4", "decimal": 5.25, "probability": 21.0, "fairDecimal": 4.76, "valueRatio": 1.103, "evPct": 10.3, "probSource": "Oddschecker AI probability"}], "favorite": "England", "focalProb": 58.0, "focalOdds": "3/4", "focalDecimal": 1.75, "focalValueRatio": 1.015, "focalEvPct": 1.5}, {"id": "ENG-GHA", "team": "England", "group": "L", "tw": "2026-06-24 03:00", "uk": "2026-06-23 20:00", "venue": "New York / New Jersey", "home": "England", "away": "Ghana", "sourceUrl": "https://www.oddschecker.com/football/world-cup/england-v-ghana/winner", "odds": {"England": "1/3", "Draw": "9/2", "Ghana": "21/2"}, "outcomes": [{"outcome": "England", "fractional": "1/3", "decimal": 1.333, "probability": 73.6, "fairDecimal": 1.36, "valueRatio": 0.982, "evPct": -1.8, "probSource": "Book-implied no-vig probability"}, {"outcome": "Draw", "fractional": "9/2", "decimal": 5.5, "probability": 17.8, "fairDecimal": 5.6, "valueRatio": 0.982, "evPct": -1.8, "probSource": "Book-implied no-vig probability"}, {"outcome": "Ghana", "fractional": "21/2", "decimal": 11.5, "probability": 8.5, "fairDecimal": 11.72, "valueRatio": 0.982, "evPct": -1.8, "probSource": "Book-implied no-vig probability"}], "favorite": "England", "focalProb": 73.6, "focalOdds": "1/3", "focalDecimal": 1.333, "focalValueRatio": 0.982, "focalEvPct": -1.8}, {"id": "PAN-ENG", "team": "England", "group": "L", "tw": "2026-06-28 04:00", "uk": "2026-06-27 21:00", "venue": "Miami", "home": "Panama", "away": "England", "sourceUrl": "https://www.oddschecker.com/football/world-cup/panama-v-england/winner", "odds": {"Panama": "21/2", "Draw": "5/1", "England": "3/10"}, "outcomes": [{"outcome": "Panama", "fractional": "21/2", "decimal": 11.5, "probability": 8.5, "fairDecimal": 11.76, "valueRatio": 0.978, "evPct": -2.2, "probSource": "Book-implied no-vig probability"}, {"outcome": "Draw", "fractional": "5/1", "decimal": 6.0, "probability": 16.3, "fairDecimal": 6.14, "valueRatio": 0.978, "evPct": -2.2, "probSource": "Book-implied no-vig probability"}, {"outcome": "England", "fractional": "3/10", "decimal": 1.3, "probability": 75.2, "fairDecimal": 1.33, "valueRatio": 0.978, "evPct": -2.2, "probSource": "Book-implied no-vig probability"}], "favorite": "England", "focalProb": 75.2, "focalOdds": "3/10", "focalDecimal": 1.3, "focalValueRatio": 0.978, "focalEvPct": -2.2}], "squads": {"Spain": [["GK", "David Raya", "Arsenal", "輪替門將"], ["DF", "Marc Pubill", "Atlético Madrid", "深度"], ["DF", "Álex Grimaldo", "Bayer Leverkusen", "左路創造"], ["DF", "Eric García", "Barcelona", "防線深度"], ["DF", "Marcos Llorente", "Atlético Madrid", "多位置"], ["MF", "Mikel Merino", "Arsenal", "中場衝擊"], ["FW", "Ferran Torres", "Barcelona", "邊鋒/九號"], ["MF", "Fabián Ruiz", "Paris Saint-Germain", "核心輪替"], ["MF", "Gavi", "Barcelona", "高壓節奏"], ["FW", "Dani Olmo", "Barcelona", "肋部創造"], ["FW", "Yeremy Pino", "Villarreal", "輪替邊路"], ["DF", "Pedro Porro", "Tottenham", "右路推進"], ["GK", "Joan García", "Espanyol", "第三門將"], ["DF", "Aymeric Laporte", "Athletic Club", "出球中衛"], ["MF", "Álex Baena", "Atlético Madrid", "傳威脅球"], ["MF", "Rodri", "Manchester City", "戰術核心"], ["FW", "Nico Williams", "Athletic Club", "傷勢觀察/爆點"], ["MF", "Martín Zubimendi", "Arsenal", "防守中場"], ["FW", "Lamine Yamal", "Barcelona", "傷勢觀察/王牌"], ["MF", "Pedri", "Barcelona", "中場核心"], ["FW", "Mikel Oyarzabal", "Real Sociedad", "效率替補"], ["DF", "Pau Cubarsí", "Barcelona", "年輕中衛"], ["GK", "Unai Simón", "Athletic Club", "一門候選"], ["DF", "Marc Cucurella", "Chelsea", "左路防守"], ["FW", "Victor Muñoz", "Real Madrid", "傷勢觀察"], ["FW", "Borja Iglesias", "Celta Vigo", "禁區支點"]], "France": [["GK", "Brice Samba", "Stade Rennais", "門將深度"], ["DF", "Malo Gusto", "Chelsea", "右路速度"], ["DF", "Lucas Digne", "Aston Villa", "左路深度"], ["DF", "Dayot Upamecano", "Bayern München", "中衛核心"], ["DF", "Jules Koundé", "Barcelona", "右中衛/右後衛"], ["MF", "Manu Koné", "Roma", "衝撞型中場"], ["FW", "Ousmane Dembélé", "Paris Saint-Germain", "邊路爆點"], ["MF", "Aurélien Tchouaméni", "Real Madrid", "中場屏障"], ["FW", "Marcus Thuram", "Inter", "前場支點"], ["FW", "Kylian Mbappé", "Real Madrid", "隊長/王牌"], ["FW", "Michael Olise", "Bayern München", "創造力"], ["FW", "Bradley Barcola", "Paris Saint-Germain", "速度邊鋒"], ["MF", "N’Golo Kanté", "Al Ittihad", "經驗/覆蓋"], ["MF", "Adrien Rabiot", "Marseille", "中場平衡"], ["DF", "Ibrahima Konaté", "Liverpool", "中衛深度"], ["GK", "Mike Maignan", "AC Milan", "一門"], ["DF", "William Saliba", "Arsenal", "防線核心"], ["MF", "Warren Zaïre-Emery", "Paris Saint-Germain", "年輕中場"], ["DF", "Theo Hernández", "AC Milan", "左路爆點"], ["FW", "Désiré Doué", "Paris Saint-Germain", "年輕變速"], ["DF", "Lucas Hernández", "Paris Saint-Germain", "多位置防線"], ["FW", "Jean-Philippe Mateta", "Crystal Palace", "禁區終結"], ["GK", "Robin Risser", "RC Strasbourg", "第三門將"], ["MF", "Rayan Cherki", "Manchester City", "創造力"], ["MF", "Maghnes Akliouche", "Monaco", "技術替補"], ["DF", "Maxence Lacroix", "Crystal Palace", "防線深度"]], "Argentina": [["GK", "Juan Musso", "Atlético Madrid", "門將深度"], ["DF", "Leonardo Balerdi", "Marseille", "OUT / 小腿傷"], ["DF", "Nicolás Tagliafico", "Lyon", "左後衛"], ["DF", "Gonzalo Montiel", "River Plate", "右後衛"], ["MF", "Leandro Paredes", "Boca Juniors", "節奏控制"], ["DF", "Lisandro Martínez", "Manchester United", "防線核心"], ["MF", "Rodrigo De Paul", "Inter Miami", "壓迫核心"], ["MF", "Valentín Barco", "Strasbourg", "左路深度"], ["FW", "Julián Álvarez", "Atlético Madrid", "前場核心"], ["FW", "Lionel Messi", "Inter Miami", "狀態管理/王牌"], ["MF", "Giovani Lo Celso", "Real Betis", "創造力"], ["GK", "Gerónimo Rulli", "Marseille", "門將輪替"], ["DF", "Cristian Romero", "Tottenham", "中衛核心"], ["MF", "Exequiel Palacios", "Bayer Leverkusen", "中場輪替"], ["MF", "Nicolás González", "Atlético Madrid", "邊路/前鋒"], ["FW", "Thiago Almada", "Atlético Madrid", "攻擊中場"], ["FW", "Giuliano Simeone", "Atlético Madrid", "前場衝擊"], ["FW", "Nico Paz", "Como", "創造力"], ["DF", "Nicolás Otamendi", "Benfica", "經驗中衛"], ["MF", "Alexis Mac Allister", "Liverpool", "中場核心"], ["FW", "José Manuel López", "Palmeiras", "支點"], ["FW", "Lautaro Martínez", "Inter", "終結核心"], ["GK", "Emiliano Martínez", "Aston Villa", "一門"], ["MF", "Enzo Fernández", "Chelsea", "中場核心"], ["DF", "Marcos Senesi", "Marseille", "Balerdi替補競爭"], ["DF", "Nahuel Molina", "Atlético Madrid", "右路推進"]], "England": [["GK", "Jordan Pickford", "Everton", "一門"], ["DF", "Ezri Konsa", "Aston Villa", "防線深度"], ["DF", "Nico O’Reilly", "Manchester City", "年輕左路"], ["MF", "Declan Rice", "Arsenal", "中場核心/健康"], ["DF", "John Stones", "Manchester City", "出球中衛"], ["DF", "Marc Guéhi", "Crystal Palace", "中衛輪替"], ["FW", "Bukayo Saka", "Arsenal", "Achilles管理"], ["MF", "Elliot Anderson", "Nottingham Forest", "中場深度"], ["FW", "Harry Kane", "Bayern München", "終結核心"], ["MF", "Jude Bellingham", "Real Madrid", "王牌中場"], ["FW", "Marcus Rashford", "Barcelona", "左路/右路替代"], ["DF", "Tino Livramento", "Newcastle", "邊後衛"], ["GK", "Dean Henderson", "Crystal Palace", "門將輪替"], ["MF", "Jordan Henderson", "Brentford", "經驗"], ["DF", "Dan Burn", "Newcastle", "高點"], ["MF", "Kobbie Mainoo", "Manchester United", "節奏/抗壓"], ["MF", "Morgan Rogers", "Aston Villa", "10號競爭"], ["FW", "Anthony Gordon", "Newcastle", "邊路速度"], ["FW", "Ollie Watkins", "Aston Villa", "替補九號"], ["FW", "Noni Madueke", "Arsenal", "純右路替代"], ["MF", "Eberechi Eze", "Arsenal", "創造力"], ["FW", "Ivan Toney", "Al Ahli", "禁區/點球"], ["GK", "James Trafford", "Manchester City", "第三門將"], ["DF", "Reece James", "Chelsea", "右路品質"], ["DF", "Djed Spence", "Tottenham", "邊路深度"], ["DF", "Jarell Quansah", "Liverpool", "中衛深度"]], "Portugal": [["GK", "Diogo Costa", "FC Porto", "一門/點球能力"], ["DF", "Nélson Semedo", "Fenerbahçe", "右後衛"], ["DF", "Rúben Dias", "Manchester City", "防線核心"], ["DF", "Tomás Araújo", "Benfica", "中衛深度"], ["DF", "Diogo Dalot", "Manchester United", "兩翼邊後衛"], ["MF", "Matheus Nunes", "Manchester City", "多位置"], ["FW", "Cristiano Ronaldo", "Al Nassr", "隊長/第六屆"], ["MF", "Bruno Fernandes", "Manchester United", "創造核心"], ["FW", "Gonçalo Ramos", "Paris Saint-Germain", "九號輪替"], ["MF", "Bernardo Silva", "Manchester City", "節奏核心"], ["FW", "João Félix", "Al Nassr", "前場變化"], ["GK", "José Sá", "Wolves", "門將深度"], ["DF", "Renato Veiga", "Villarreal", "防線深度"], ["DF", "Gonçalo Inácio", "Sporting CP", "左腳中衛"], ["MF", "João Neves", "Paris Saint-Germain", "中場/邊路彈性"], ["FW", "Francisco Trincão", "Sporting CP", "右路創造"], ["FW", "Rafael Leão", "AC Milan", "左路爆點"], ["FW", "Pedro Neto", "Chelsea", "速度邊路"], ["FW", "Gonçalo Guedes", "Real Sociedad", "前場輪替"], ["DF", "João Cancelo", "Al Hilal", "兩翼推進"], ["MF", "Rúben Neves", "Al Hilal", "節奏控制"], ["GK", "Rui Silva", "Sporting CP", "門將深度"], ["MF", "Vitinha", "Paris Saint-Germain", "中場核心"], ["DF", "Nuno Mendes", "Paris Saint-Germain", "左路王牌"], ["DF", "Nélson Monte", "Almería", "防線深度"], ["FW", "Francisco Conceição", "Juventus", "右路變速"]], "巴西": [["GK", "Alisson", "Liverpool", "一門"], ["MF", "Ederson Silva", "Atalanta", "Wesley替補名單"], ["DF", "Gabriel Magalhães", "Arsenal", "中衛核心"], ["DF", "Marquinhos", "Paris Saint-Germain", "防線領袖"], ["MF", "Casemiro", "Manchester United", "中場經驗"], ["DF", "Alex Sandro", "Flamengo", "左後衛"], ["FW", "Vinícius Júnior", "Real Madrid", "左路王牌"], ["MF", "Bruno Guimarães", "Newcastle", "中場核心"], ["FW", "Matheus Cunha", "Manchester United", "前場連結"], ["FW", "Neymar Jr", "Santos", "小腿狀態觀察"], ["FW", "Raphinha", "Barcelona", "右路爆點"], ["GK", "Weverton", "Grêmio", "門將深度"], ["DF", "Danilo", "Flamengo", "可能右後衛"], ["DF", "Bremer", "Juventus", "中衛深度"], ["DF", "Léo Pereira", "Flamengo", "防線深度"], ["DF", "Douglas Santos", "Zenit", "左路深度"], ["MF", "Fabinho", "Al Ittihad", "防守中場"], ["MF", "Danilo Santos", "Botafogo", "中場深度"], ["FW", "Endrick", "Lyon", "年輕前鋒"], ["MF", "Lucas Paquetá", "Flamengo", "創造力"], ["FW", "Luiz Henrique", "Cruzeiro", "邊路衝擊"], ["FW", "Gabriel Martinelli", "Arsenal", "左路速度"], ["GK", "Ederson", "Fenerbahçe", "門將輪替"], ["DF", "Roger Ibanez", "Al Ahli", "右後衛代班候選"], ["FW", "Igor Thiago", "Brentford", "禁區支點"], ["FW", "Rayan", "AFC Bournemouth", "年輕衝擊"]]}, "status_sources": {"Spain": "Yamal、Nico Williams、Victor Muñoz 傷勢管理，主帥預期可趕上首戰；是否先發仍需觀察。", "France": "Deschamps 末屆；Mbappé 擔任隊長，前場深度強，Camavinga、Kolo Muani 等未入選。", "Argentina": "FIFA 名單列入 Balerdi，但 Reuters 6/6 報導他右小腿傷退出，替補尚待確認。Messi 屬狀態管理重點。", "England": "Saka 仍受阿基里斯腱不適影響，Tuchel 明確表示需要管理，不太可能場場先發且踢滿。", "Portugal": "Guardian 指出 葡萄牙的核心軸線清楚：Diogo Costa、Rúben Dias、Bruno Fernandes、Bernardo Silva、Ronaldo，且 João Neves、Matheus Nunes、Cancelo、Dalot 提供多位置彈性。", "巴西": "Wesley 因大腿傷退出，Ancelotti 未補右後衛而補進 Ederson Silva；Danilo / Roger Ibanez / 中場客串右後衛皆可能。Neymar 小腿狀態需觀察。"}, "generated": "2026-06-10", "palette": ["#3CAC3B", "#2A398D", "#E61D25", "#D1D4D1", "#474A4A"]}</script>
+<script>
+const DATA = JSON.parse(document.getElementById('data').textContent);
+let current='All';
+const COUNTRY_ZH = {
+ 'Spain':'西班牙','France':'法國','Argentina':'阿根廷','England':'英格蘭','Portugal':'葡萄牙','巴西':'巴西','Morocco':'摩洛哥','Haiti':'海地','Scotland':'蘇格蘭','Cape Verde':'維德角','Saudi Arabia':'沙烏地阿拉伯','Uruguay':'烏拉圭','Senegal':'塞內加爾','Iraq':'伊拉克','Norway':'挪威','Austria':'奧地利','Algeria':'阿爾及利亞','Jordan':'約旦','Uzbekistan':'烏茲別克','Colombia':'哥倫比亞','Croatia':'克羅埃西亞','Ghana':'迦納','Panama':'巴拿馬','Draw':'和局'
+};
+const CITY_ZH = {'Miami':'邁阿密','Philadelphia':'費城','Los Angeles':'洛杉磯','Vancouver':'溫哥華','Kansas City':'堪薩斯城','East Rutherford':'東盧瑟福','Foxborough':'福克斯堡','Dallas':'達拉斯','Toronto':'多倫多','New York / New Jersey':'紐約／紐澤西'};
+const zh = t => DATA.teams[t]?.zh || COUNTRY_ZH[t] || t;
+const city = v => CITY_ZH[v] || v;
+const flag = t => DATA.teams[t]?.flag || '⚽';
+function clsEV(v){return v>2?'value-pos':(v<-2?'value-neg':'value-neutral')}
+function teamButtons(){
+ const tabs=document.getElementById('tabs'); tabs.innerHTML='';
+ const all=document.createElement('button'); all.className='tab active'; all.textContent='全部六隊'; all.onclick=()=>setTeam('All'); tabs.appendChild(all);
+ DATA.team_order.forEach(t=>{const b=document.createElement('button'); b.className='tab'; b.textContent=`${flag(t)} ${zh(t)}`; b.onclick=()=>setTeam(t); tabs.appendChild(b);});
+}
+function setTeam(t){current=t; document.querySelectorAll('.tab').forEach((b,i)=>b.classList.toggle('active', i===0?t==='All':DATA.team_order[i-1]===t)); renderAll();}
+function matchesFiltered(){
+ const q=document.getElementById('search').value.trim().toLowerCase();
+ return DATA.matches.filter(m=>{
+   const base=[m.team,zh(m.team),zh(m.home),zh(m.away),m.home,m.away,city(m.venue),m.venue,m.group,m.tw,...m.outcomes.map(o=>zh(o.outcome)),...m.outcomes.map(o=>o.outcome)].join(' ').toLowerCase();
+   return (current==='All'||m.team===current) && (!q||base.includes(q));
+ });
+}
+function renderTeamCards(){
+ const wrap=document.getElementById('teamCards'); wrap.innerHTML='';
+ DATA.team_order.forEach(t=>{
+   if(current!=='All'&&current!==t) return;
+   const tm=DATA.teams[t], ms=DATA.matches.filter(m=>m.team===t);
+   const card=document.createElement('article'); card.className='card searchable'; card.dataset.search=[t,tm.zh,tm.style,tm.take,tm.risk].join(' ').toLowerCase();
+   const delta=tm.titleDelta;
+   card.innerHTML=`<div class="card-inner">
+     <div class="team-head"><div><div class="flag">${tm.flag}</div><div class="team-title">${tm.zh}</div></div><span class="badge ${tm.valueLabel==='價值偏高'?'green':tm.valueLabel==='價格偏熱'?'red':'blue'}">${tm.valueLabel}</span></div>
+     <div class="kpi-grid">
+       <div class="kpi"><span>Opta冠軍率</span><b>${tm.opta}%</b></div>
+       <div class="kpi"><span>冠軍賠率</span><b>${tm.titleOdds}</b></div>
+       <div class="kpi"><span>市場隱含</span><b>${tm.titleImplied}%</b></div>
+       <div class="kpi"><span>模型-市場</span><b class="${delta>=0?'value-pos':'value-neg'}">${delta>0?'+':''}${delta}%</b></div>
+     </div>
+     <p class="small"><b>打法：</b>${tm.style}</p>
+     <p class="small"><b>投注評語：</b>${tm.take}</p>
+     <p class="small"><b>主要風險：</b>${tm.risk}</p>
+     <div class="match-strip">${ms.map(m=>`<div class="mini-match"><b>${m.tw.slice(5)}</b><div>${zh(m.home)} 對 ${zh(m.away)}<div class="bar"><i style="width:${m.focalProb}%"></i></div></div><span class="badge">${m.focalProb}% / ${m.focalOdds}</span></div>`).join('')}</div>
+   </div>`;
+   wrap.appendChild(card);
+ });
+}
+function outcomeCompact(m){return m.outcomes.map(o=>`<div class="outcome-row"><span class="outcome-name">${zh(o.outcome)}</span><span>${o.probability}%</span><span>${o.fractional}</span><span class="probbar"><i style="width:${o.probability}%"></i></span></div>`).join('')}
+function renderMatchTable(){
+ const tbody=document.querySelector('#matchTable tbody'); tbody.innerHTML='';
+ matchesFiltered().forEach(m=>{
+  const ratio=m.focalValueRatio, ev=m.focalEvPct;
+  const tr=document.createElement('tr');
+  tr.innerHTML=`<td><b>${m.tw}</b><br><span class="small">UK ${m.uk}</span></td><td>${m.group} 組<br><span class="small">${city(m.venue)}</span></td><td><b>${zh(m.home)} 對 ${zh(m.away)}</b><br><span class="small">焦點：${flag(m.team)} ${zh(m.team)}</span></td><td><b>${m.focalProb}%</b><div class="bar"><i style="width:${m.focalProb}%"></i></div></td><td><b>${m.focalOdds}</b><br><span class="small">Dec ${m.focalDecimal}</span></td><td>${outcomeCompact(m)}</td><td><b class="${clsEV(ev)}">${ratio}</b><br><span class="small ${clsEV(ev)}">EV ${ev>0?'+':''}${ev}%</span></td><td><span class="badge ${m.outcomes[0].probSource.includes('AI')?'blue':'green'}">${m.outcomes[0].probSource.includes('AI')?'AI 機率':'市場去水'}</span></td>`;
+  tbody.appendChild(tr);
+ });
+}
+function renderMatchCards(){
+ const wrap=document.getElementById('matchCards'); wrap.innerHTML='';
+ matchesFiltered().forEach(m=>{
+  const div=document.createElement('article'); div.className='match-card';
+  div.innerHTML=`<div class="match-top"><div><div class="match-teams">${zh(m.home)} <span class="small">對</span> ${zh(m.away)}</div><div class="small">${m.tw} 台灣時間 · ${m.group} 組 · ${city(m.venue)}</div></div><span class="badge">焦點 ${zh(m.team)}</span></div>
+  <div class="outcomes">${m.outcomes.map(o=>`<div class="outcome-card"><b>${zh(o.outcome)}</b><span>${o.probability}%</span><span>${o.fractional}</span><span class="probbar"><i style="width:${o.probability}%"></i></span><b class="${clsEV(o.evPct)}">${o.evPct>0?'+':''}${o.evPct}%</b></div>`).join('')}</div>
+  <p class="small">資料型態：${m.outcomes[0].probSource} · 公平賠率以 1 / 勝率計算。</p>`;
+  wrap.appendChild(div);
+ });
+}
+function renderSquads(){
+ const grid=document.getElementById('squadGrid'); grid.innerHTML='';
+ DATA.team_order.forEach((t,idx)=>{
+   if(current!=='All'&&current!==t) return;
+   const details=document.createElement('details'); details.className='squad'; if(['Spain','巴西'].includes(t)||current===t) details.open=true;
+   const rows=DATA.squads[t].map(p=>`<tr><td class="pos">${p[0]}</td><td><b>${p[1]}</b></td><td>${p[2]}</td><td><span class="badge ${p[3].includes('OUT')||p[3].includes('傷')||p[3].includes('Achilles')?'red':p[3].includes('核心')||p[3].includes('王牌')?'blue':'green'}">${p[3]}</span></td></tr>`).join('');
+   details.innerHTML=`<summary><span>${flag(t)} ${zh(t)}｜${DATA.squads[t].length} 人名單</span><span class="small">展開/收合</span></summary><div class="status-box">${DATA.status_sources[t]}</div><table class="player-table"><thead><tr><th>位置</th><th>球員</th><th>俱樂部</th><th>現況/角色</th></tr></thead><tbody>${rows}</tbody></table>`;
+   grid.appendChild(details);
+ });
+}
+function filterSearchables(){
+ const q=document.getElementById('search').value.trim().toLowerCase();
+ document.querySelectorAll('.searchable').forEach(el=>el.classList.toggle('hide', q && !el.dataset.search.includes(q)));
+}
+function money(n){return 'NT$'+Math.round(n).toLocaleString('zh-TW')}
+function updateStakeCalculator(){
+ const bankroll=Math.max(0, Number(document.getElementById('bankrollInput')?.value||0));
+ const cfg={argentina:.45,france:.35,england:.15,reserve:.05};
+ const odds={}; document.querySelectorAll('.odds-input').forEach(i=>odds[i.dataset.key]=Math.max(1.01,Number(i.value||1.01)));
+ const stakes={argentina:bankroll*cfg.argentina,france:bankroll*cfg.france,england:bankroll*cfg.england,reserve:bankroll*cfg.reserve};
+ ['argentina','france','england'].forEach(k=>{
+   const s=Math.round(stakes[k]);
+   const r=s*(odds[k]||1);
+   const stakeEl=document.getElementById('stake-'+k), retEl=document.getElementById('return-'+k);
+   if(stakeEl) stakeEl.textContent=money(s);
+   if(retEl) retEl.textContent=money(r);
+ });
+ const reserve=Math.round(stakes.reserve);
+ document.getElementById('stake-reserve').textContent=money(reserve);
+ const stakeTotal=Math.round(stakes.argentina+stakes.france+stakes.england);
+ const allReturn=Math.round(stakes.argentina*odds.argentina+stakes.france*odds.france+stakes.england*odds.england+stakes.reserve);
+ const allProfit=allReturn-bankroll;
+ const mainReturn=Math.round(stakes.argentina*odds.argentina+stakes.france*odds.france+stakes.reserve);
+ const mainProfit=mainReturn-bankroll;
+ document.getElementById('totalStake').textContent=money(stakeTotal);
+ document.getElementById('allWinReturn').textContent=money(allReturn);
+ const allEl=document.getElementById('allWinProfit'); allEl.textContent=(allProfit>=0?'+':'')+money(allProfit).replace('NT$','NT$'); allEl.className=allProfit>=0?'positive':'negative';
+ const mainEl=document.getElementById('mainWinProfit'); mainEl.textContent=(mainProfit>=0?'+':'')+money(mainProfit).replace('NT$','NT$'); mainEl.className=mainProfit>=0?'positive':'negative';
+}
+function bindStakeCalculator(){
+ document.getElementById('bankrollInput')?.addEventListener('input',updateStakeCalculator);
+ document.querySelectorAll('.odds-input').forEach(i=>i.addEventListener('input',updateStakeCalculator));
+ document.querySelectorAll('[data-bankroll]').forEach(b=>b.addEventListener('click',()=>{document.getElementById('bankrollInput').value=b.dataset.bankroll; updateStakeCalculator();}));
+ updateStakeCalculator();
+}
+function renderAll(){renderTeamCards(); renderMatchTable(); renderMatchCards(); renderSquads(); filterSearchables(); updateStakeCalculator();}
+document.getElementById('search').addEventListener('input', renderAll);
+teamButtons(); renderAll(); bindStakeCalculator();
+</script>
+
+<script>
+const MARKET_OPTIONS = [
+ {id:'s_arg',cat:'單場',catClass:'',name:'阿根廷 勝 阿爾及利亞',prob:73.0,threshold:1.37,odds:1.40,pct:{conservative:35,balanced:28,longshot:25},note:'短期主力：友善小組＋單場勝率高'},
+ {id:'s_fra',cat:'單場',catClass:'',name:'法國 勝 塞內加爾',prob:68.0,threshold:1.47,odds:1.48,pct:{conservative:30,balanced:24,longshot:22},note:'主力但塞內加爾不弱，低於底線不追'},
+ {id:'s_eng',cat:'單場',catClass:'',name:'英格蘭 勝 克羅埃西亞',prob:58.0,threshold:1.72,odds:1.75,pct:{conservative:15,balanced:10,longshot:8},note:'波動較高，只當小注增益'},
+ {id:'g_arg',cat:'小組盤',catClass:'group',name:'阿根廷 J 組第一',prob:73.0,threshold:1.37,odds:1.38,pct:{conservative:10,balanced:18,longshot:15},note:'小組盤首選，賽程與路徑相對友善'},
+ {id:'g_eng',cat:'小組盤',catClass:'group',name:'英格蘭 L 組第一',prob:67.9,threshold:1.47,odds:1.48,pct:{conservative:5,balanced:12,longshot:10},note:'可加入，但首戰克羅埃西亞不輕鬆'},
+ {id:'g_spa',cat:'小組盤',catClass:'group',name:'西班牙 H 組第一',prob:75.3,threshold:1.33,odds:1.30,pct:{conservative:0,balanced:5,longshot:5},note:'很穩但常被壓低，達 1.33 才考慮'},
+ {id:'c_arg',cat:'冠軍盤',catClass:'champion',name:'阿根廷 冠軍',prob:10.4,threshold:9.62,odds:6.25,pct:{conservative:0,balanced:0,longshot:5},note:'冠軍盤唯一可觀察；未達 9.60 不建議'},
+ {id:'c_spa',cat:'冠軍盤',catClass:'champion',name:'西班牙 冠軍',prob:16.1,threshold:6.21,odds:4.00,pct:{conservative:0,balanced:0,longshot:0},note:'最可能奪冠，但低於 6.20 不划算'},
+ {id:'c_fra',cat:'冠軍盤',catClass:'champion',name:'法國 冠軍',prob:13.0,threshold:7.69,odds:4.25,pct:{conservative:0,balanced:0,longshot:0},note:'實力強，但若台灣盤接近 4.25 價格太低'}
+];
+let portfolioMode='conservative';
+function renderMarketOptions(){
+ const wrap=document.getElementById('marketOptions'); if(!wrap) return;
+ const bankroll=Math.max(0, Number(document.getElementById('portfolioBankroll')?.value||0));
+ let activeStake=0, reserve=0, allReturn=0;
+ wrap.innerHTML=MARKET_OPTIONS.map(o=>{
+   const pct=o.pct[portfolioMode]||0;
+   const input=document.querySelector(`.market-odds[data-id="${o.id}"]`);
+   const odds=input?Math.max(1.01,Number(input.value||o.odds)):o.odds;
+   const enabled=pct>0 && odds>=o.threshold;
+   const stake=enabled?Math.round(bankroll*pct/100):0;
+   if(pct>0 && !enabled) reserve += Math.round(bankroll*pct/100);
+   activeStake += stake;
+   allReturn += stake*odds;
+   const ratio=((o.prob/100)*odds).toFixed(2);
+   return `<div class="market-option" data-market-row="${o.id}">
+     <div class="market-cat ${o.catClass}">${o.cat}</div>
+     <div><div class="market-name">${o.name}</div><div class="market-meta">${o.note}<br>模型 ${o.prob}%｜底線 ${o.threshold.toFixed(2)}｜勝率賠率比 ${ratio}</div></div>
+     <div class="market-meta">建議比例<br><b>${pct}%</b></div>
+     <label class="market-meta">實際賠率<br><input class="market-odds" data-id="${o.id}" type="number" min="1.01" step="0.01" value="${odds.toFixed(2)}"></label>
+     <div class="market-stake">${money(stake)}</div>
+     <div class="market-status ${enabled?'go':'stop'}">${pct===0?'觀察':enabled?'可下':'未達底線'}</div>
+   </div>`;
+ }).join('');
+ reserve += Math.max(0, bankroll-activeStake-reserve);
+ allReturn += reserve;
+ const profit=allReturn-bankroll;
+ document.getElementById('marketStakeTotal').textContent=money(activeStake);
+ document.getElementById('marketReserve').textContent=money(reserve);
+ document.getElementById('marketReturn').textContent=money(allReturn);
+ const p=document.getElementById('marketProfit'); p.textContent=(profit>=0?'+':'')+money(profit).replace('NT$','NT$'); p.className=profit>=0?'positive':'negative';
+ document.querySelectorAll('.market-odds').forEach(i=>i.addEventListener('input', renderMarketOptions, {once:true}));
+}
+function bindMarketPortfolio(){
+ const input=document.getElementById('portfolioBankroll'); if(!input) return;
+ input.addEventListener('input', renderMarketOptions);
+ document.querySelectorAll('[data-portfolio-bankroll]').forEach(b=>b.addEventListener('click',()=>{input.value=b.dataset.portfolioBankroll; renderMarketOptions();}));
+ document.querySelectorAll('#portfolioMode button').forEach(btn=>btn.addEventListener('click',()=>{portfolioMode=btn.dataset.mode; document.querySelectorAll('#portfolioMode button').forEach(x=>x.classList.toggle('active',x===btn)); renderMarketOptions();}));
+ renderMarketOptions();
+}
+bindMarketPortfolio();
+</script>
+
+</body>
+</html>
